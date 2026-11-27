@@ -40,8 +40,6 @@ Each paper is categorised by:
 | Backend  | Node.js, Express 4, Mongoose 8 |
 | Database | MongoDB |
 | Auth     | JSON Web Tokens (JWT), bcryptjs |
-| Uploads  | Multer (local disk storage) |
-
 ---
 
 ## 📁 Project Structure
@@ -223,16 +221,6 @@ This project is suitable for learning and local use. Before putting it on the in
 
 ---
 
-## 🛣️ Possible Improvements
-
-- Search and filter papers by semester, year, subject and type
-- Email-based password reset
-- Pagination for papers, students and activities
-- Cloud storage for PDFs
-- Unit and integration tests
-- Docker setup and deployment guide
-- Environment-based API URL for the frontend (`REACT_APP_API_URL`)
-
 ---
 
 ## 🤝 Contributing
@@ -247,12 +235,4 @@ Contributions are welcome!
 
 ---
 
-## 📜 License
 
-No license has been specified yet. Add a `LICENSE` file (for example, [MIT](https://choosealicense.com/licenses/mit/)) to let others know how they may use this project.
-
----
-
-## 👤 Author
-
-Created by **<your-name>** — [GitHub](https://github.com/<your-username>)
